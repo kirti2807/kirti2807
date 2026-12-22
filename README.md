@@ -49,10 +49,19 @@
 
 ### 📂 Featured Projects
 
-My portfolio projects and dashboard learning roadmap:
+Selected analytics project themes for my portfolio, inspired by the types of projects I explored on public GitHub profiles. I will build and document my own analysis, datasets, dashboards, and findings.
 
-| Project | Description | Tools | Status |
+| Project | Focus | Tools | Status |
 |---|---|---|---|
+| Blinkit Sales Dashboard | Retail sales, product categories, outlet performance, and sales KPIs | Excel, Power BI | Planned |
+| Finance Dashboard | Income, expenses, savings, and financial trends | Excel, Power BI | Planned |
+| Car Sales Dashboard | Vehicle sales, revenue trends, and model performance | Excel, Power BI | Planned |
+| HR Analysis Dashboard | Employee headcount, department trends, and workforce insights | Excel, Power BI | Planned |
+| Zomato Restaurant Analysis | Restaurant ratings, cuisines, pricing, and location trends | Excel, SQL, Power BI | Planned |
+
+> These are project themes and titles for my own future work, not copies of another developer's repositories. I will mark each project as completed only after building and uploading my own files and analysis.
+
+---|---|---|---|
 | [Retail Sales Analysis](./projects/retail-sales-analysis/) | Analyse retail sales data, calculate KPIs, compare regions and products, and create charts. Starter workbook and guide are included. | Excel | In progress |
 | Blinkit Sales Dashboard | Planned dashboard to explore sales, item categories, outlet performance, and business KPIs using a practice dataset. | Power BI | Planned |
 | Finance Dashboard | Planned dashboard to analyse income, expenses, savings, and financial trends using a practice dataset. | Power BI | Planned |
