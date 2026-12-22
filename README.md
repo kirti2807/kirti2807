@@ -31,11 +31,13 @@ I am an IT graduate developing practical skills in data analysis, reporting, dat
 Project documentation and source-code links will be added as each repository is prepared. The Contract Reminder System source repository is currently private.
 
 ## Certifications
-- IBM SkillsBuild – Data Fundamentals
-- UI/UX Certification
-- MS-CIT
 
-Certificate files and verification links will be added in the **certificates** folder when available.
+- Deloitte Australia – Data Analytics Job Simulation (Deloitte, December 2026)
+- Website UI/UX Designing Using ChatGPT (Simplilearn SkillUp, October 2024)
+- Industrial Exposure Training – Management Services (JNPA, June 2025)
+
+[View certification details on LinkedIn](https://www.linkedin.com/in/kirti-mhatre-26b373219/details/certifications/). Certificate files and direct verification links can be added in the [certificates folder](https://github.com/kirti2807/kirti2807/tree/main/certificates).
+
 
 ## Connect
 - GitHub: [@kirti2807](https://github.com/kirti2807)
