@@ -46,18 +46,18 @@ BSc Information Technology graduate interested in data analytics, reporting, and
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva">
 </p>
 
-## Featured Projects
+## Featured Project
 
-| Project | Overview | Tools | Status |
-|---|---|---|---|
-| [Retail Sales Analysis](./projects/retail-sales-analysis/) | Beginner project analysing sample retail orders, KPIs, product and regional trends, and charts. Includes a starter workbook and guide. | Excel | In progress |
-| Blinkit Sales Dashboard | Planned retail dashboard covering sales, product categories, outlet performance, and KPIs. | Power BI | Planned |
-| Finance Dashboard | Planned analysis of income, expenses, savings, and financial trends. | Excel, Power BI | Planned |
-| Car Sales Dashboard | Planned analysis of vehicle sales, revenue trends, and model performance. | Excel, Power BI | Planned |
-| HR Analysis Dashboard | Planned analysis of headcount, departments, and workforce metrics. | Excel, Power BI | Planned |
-| Zomato Restaurant Analysis | Planned analysis of restaurant ratings, cuisines, pricing, and location trends. | Excel, SQL, Power BI | Planned |
+### Retail Sales Analysis — Excel
 
-*Planned projects will be marked complete only after I build and publish my own datasets, analysis, and dashboard files.*
+A beginner-friendly retail sales analysis project using a practice dataset to explore sales performance, calculate key metrics, and identify product and regional trends.
+
+- **Tools:** Microsoft Excel
+- **Includes:** Sales dataset, KPI calculations, PivotTables, charts, and insights
+- **Status:** In progress
+
+[View Retail Sales Analysis project](./projects/retail-sales-analysis/)
+
 
 ## Certificates & Training
 
