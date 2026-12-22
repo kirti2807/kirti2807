@@ -46,18 +46,6 @@ BSc Information Technology graduate interested in data analytics, reporting, and
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva">
 </p>
 
-## Featured Project
-
-### Retail Sales Analysis — Excel
-
-A beginner-friendly retail sales analysis project using a practice dataset to explore sales performance, calculate key metrics, and identify product and regional trends.
-
-- **Tools:** Microsoft Excel
-- **Includes:** Sales dataset, KPI calculations, PivotTables, charts, and insights
-- **Status:** In progress
-
-[View Retail Sales Analysis project](./projects/retail-sales-analysis/)
-
 
 ## Certificates & Training
 
