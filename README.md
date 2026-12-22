@@ -1,11 +1,11 @@
 # Hi, I'm Kirti Mhatre 👋
 
-🎓 **BSc IT Graduate (2026) | Aspiring Data Analyst**
+🎓 **MSC IT Graduate (2026) | Aspiring Data Analyst**
 
 I am an IT graduate developing practical skills in data analysis, reporting, databases, and web development. I enjoy learning by building projects and turning information into useful insights.
 
 ## About Me
-- 🎓 BSc Information Technology graduate
+- 🎓 msc Information Technology graduate
 - 📊 Interested in Data Analytics, MIS, and Reporting roles
 - 🌱 Currently practising Excel, SQL, and Power BI
 - 💻 Also interested in web development and database applications
