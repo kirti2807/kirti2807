@@ -1,17 +1,27 @@
-# Certificates
+# Certifications
 
-This folder is for genuine certificate files and verification links.
+The following certifications are listed on my LinkedIn profile.
 
-## Add a certificate
-1. Open this folder in the repository.
-2. Choose **Add file → Upload files**.
-3. Upload the PDF or a clear image of the certificate.
-4. Use a simple filename, for example `IBM-SkillsBuild-Data-Fundamentals.pdf`.
-5. Add a commit message and select **Commit changes**.
+## 1. Deloitte Australia – Data Analytics Job Simulation
+- **Issuer:** Deloitte
+- **Issued:** December 2026
+- **Credential ID:** 6b1adbc901bade1011c48478
+- **Skills shown:** Data Analytics, Data Analysis, Data Visualization, Database Design, Microsoft Excel
+- **LinkedIn:** [View certifications on LinkedIn](https://www.linkedin.com/in/kirti-mhatre-26b373219/details/certifications/)
 
-## Certificates to add
-- IBM SkillsBuild – Data Fundamentals
-- UI/UX Certification
-- MS-CIT
+## 2. Website UI/UX Designing Using ChatGPT
+- **Issuer:** Simplilearn SkillUp
+- **Issued:** October 2024
+- **Skills shown:** User Interface Design, Web Design, and related skills
+- **LinkedIn:** [View certifications on LinkedIn](https://www.linkedin.com/in/kirti-mhatre-26b373219/details/certifications/)
 
-Only upload certificates you have earned. Check each PDF/image before making this public, and hide certificate IDs, QR codes, or personal details you do not want publicly visible.
+## 3. Industrial Exposure Training – Management Services
+- **Issuer:** Jawaharlal Nehru Port Authority (JNPA)
+- **Issued:** June 2025
+- **Credential ID:** JNP/A/TC/2025-26
+- **Training:** One-month Industrial Exposure Training in Management Services at JNPA, Navi Mumbai
+- **LinkedIn:** [View certifications on LinkedIn](https://www.linkedin.com/in/kirti-mhatre-26b373219/details/certifications/)
+
+---
+
+**Note:** These details were transcribed from the LinkedIn certifications screenshot. The screenshot does not show direct public credential-verification URLs. Add the original certificate PDFs/images or direct verification links when available.
