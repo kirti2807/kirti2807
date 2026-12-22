@@ -48,8 +48,22 @@
 ---
 
 ### 📂 Featured Projects
-| Project | Description | Tools |
-|---|---|---|
+
+My portfolio projects and dashboard learning roadmap:
+
+| Project | Description | Tools | Status |
+|---|---|---|---|
+| [Retail Sales Analysis](./projects/retail-sales-analysis/) | Analyse retail sales data, calculate KPIs, compare regions and products, and create charts. Starter workbook and guide are included. | Excel | In progress |
+| Blinkit Sales Dashboard | Planned dashboard to explore sales, item categories, outlet performance, and business KPIs using a practice dataset. | Power BI | Planned |
+| Finance Dashboard | Planned dashboard to analyse income, expenses, savings, and financial trends using a practice dataset. | Power BI | Planned |
+| Car Sales Dashboard | Planned dashboard to explore car sales, vehicle categories, revenue, and sales trends using a practice dataset. | Power BI | Planned |
+| HR Analysis Dashboard | Planned dashboard to explore workforce headcount, department mix, and HR metrics using a practice dataset. | Power BI | Planned |
+| Contract Reminder System | Internship project for tracking contract reminders. Source repository is private. | HTML, CSS, JavaScript, MySQL | Existing private repo |
+| FinMine – Personal Finance Tracker | Academic project; details and repository to be documented. | To be confirmed | To be added |
+
+> The four Power BI dashboard titles above are portfolio plans inspired by common analytics project themes. They are not copied from another GitHub account. I will publish datasets, dashboards, screenshots, and findings only after completing my own versions.
+
+---|---|---|
 | [Retail Sales Analysis](./projects/retail-sales-analysis/) | Excel project using synthetic practice data to explore sales trends, KPIs, PivotTables, charts, and findings. | Excel |
 | [Contract Reminder System](https://github.com/kirti2807/contract-reminder-system-) | Internship project for tracking contract reminders. Source repository is private. | HTML, CSS, JavaScript, MySQL |
 | FinMine – Personal Finance Tracker | Academic project; repository and documentation to be added. | Details to be confirmed |
