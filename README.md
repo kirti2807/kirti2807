@@ -1,54 +1,44 @@
 # Hi, I'm Kirti Mhatre 👋
 
-🎓 BSc IT Graduate | Aspiring Data Analyst
+🎓 **BSc IT Graduate (2026) | Aspiring Data Analyst**
 
-I am an IT graduate building practical skills in **Excel, SQL, Power BI, and web development**. I enjoy working with data, creating useful solutions, and learning through hands-on projects.
+I am an IT graduate developing practical skills in data analysis, reporting, databases, and web development. I enjoy learning by building projects and turning information into useful insights.
 
 ## About Me
-- 🎓 BSc Information Technology (2026)
-- 📊 Interested in Data Analytics, MIS, and Reporting
-- 💻 Background in web development and database projects
-- 🌱 Currently strengthening Excel, SQL, and Power BI
+- 🎓 BSc Information Technology graduate
+- 📊 Interested in Data Analytics, MIS, and Reporting roles
+- 🌱 Currently practising Excel, SQL, and Power BI
+- 💻 Also interested in web development and database applications
 - 📍 Mumbai, India
 
 ## Skills
 
-**Data & Analytics**
-- Microsoft Excel
-- SQL and MySQL
-- Power BI (learning)
+**Data & Analytics:** Microsoft Excel, SQL, MySQL, Power BI (learning)
 
-**Web & Development**
-- HTML, CSS, JavaScript
-- PHP
-- Node.js and Express
-- React
+**Web Development:** HTML, CSS, JavaScript, PHP, Node.js, Express, React
 
-**Other Tools**
-- Git and GitHub
-- Canva
-- MS Office
+**Tools:** Git, GitHub, MS Office, Canva
 
 ## Projects
 
-| Project | Description | Tools |
+| Project | Status | Tools / Focus |
 |---|---|---|
-| Retail Sales Analysis | Beginner-friendly analysis of retail sales data, including cleaning, formulas, and summary insights. | Excel |
-| Sales Performance Analysis | Sales reporting and performance analysis project. | Excel, Power BI (planned) |
-| FinMine – Personal Finance Tracker | Personal finance tracking project. | Add project technologies |
-| Contract Reminder System | Internship project to manage contract reminders. | HTML, CSS, JavaScript, MySQL |
+| Retail Sales Analysis | In progress | Excel |
+| Sales Performance Analysis | In progress | Excel; Power BI planned |
+| FinMine – Personal Finance Tracker | Portfolio project | Project details to be documented |
+| Contract Reminder System | Internship project | HTML, CSS, JavaScript, MySQL |
 
-> Project repositories and documentation will be linked here as each project is uploaded. Only include work and results that you have completed and can explain.
+Project documentation and source-code links will be added as each repository is prepared. The Contract Reminder System source repository is currently private.
 
 ## Certifications
 - IBM SkillsBuild – Data Fundamentals
 - UI/UX Certification
 - MS-CIT
 
-*Certificate files or verification links will be added as they are uploaded.*
+Certificate files and verification links will be added in the **certificates** folder when available.
 
 ## Connect
 - GitHub: [@kirti2807](https://github.com/kirti2807)
 
 ---
-⭐ Thank you for visiting my profile!
+⭐ Thanks for visiting my profile!
