@@ -39,6 +39,7 @@ Certificate files and verification links will be added in the **certificates** f
 
 ## Connect
 - GitHub: [@kirti2807](https://github.com/kirti2807)
+- LinkedIn: [Kirti Mhatre](https://www.linkedin.com/in/kirti-mhatre-26b373219)
 
 ---
 ⭐ Thanks for visiting my profile!
