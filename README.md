@@ -47,6 +47,18 @@ BSc Information Technology graduate interested in data analytics, reporting, and
 </p>
 
 
+## Featured Project
+
+### The Pretty Petals — Sales & Business Performance Dashboard
+
+A Power BI and Excel analytics project based on The Pretty Petals handmade-gifting business. The project explores sales performance, product trends, and business expenses using three datasets: Sales, Products, and Expenses.
+
+- **Tools:** Microsoft Excel, Power BI
+- **Analysis:** Revenue and sales trends, product performance, and expense tracking
+- **Status:** In progress — data imported into Power BI; dashboard development underway
+
+[View project documentation](./projects/pretty-petals-sales-analytics/)
+
 ## Certificates & Training
 
 | Certificate | Issuer | Date | Credential |
